@@ -36,3 +36,7 @@ What does not work well yet:
 - When a changed line is not covered by any test in a package, frontrun runs every test in that package. Changing `add` therefore runs all of ui, because ui's coverage never touches `add`. That is a safe choice, but it removes the savings in sibling packages. Sharing one coverage map across packages, or a way to say that a package's tests cannot run a line, would fix it.
 - Lage's own cache only skips a package whose inputs are unchanged. It does not know about frontrun's data, so keep `.frontrun` out of lage's input and output globs.
 - Frontrun records coverage only on a full passing run with a clean working tree.
+
+## License
+
+[MIT](LICENSE)
