@@ -1,0 +1,8 @@
+{
+  "name": "@poc/tools",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "FRONTRUN_DIR=packages/tools/.frontrun vitest run --config vitest.config.js"
+  }
+}
