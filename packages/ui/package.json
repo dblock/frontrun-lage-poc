@@ -1,0 +1,11 @@
+{
+  "name": "@poc/ui",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "FRONTRUN_DIR=packages/ui/.frontrun vitest run --config vitest.config.js"
+  },
+  "dependencies": {
+    "@poc/core": "*"
+  }
+}
